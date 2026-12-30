@@ -38,3 +38,6 @@ python3 scripts/export_powerbi.py stl311.db data
 
 ## Key findings
 See `02_findings.md`. Independent analysis of public data; not a City of St. Louis project.
+
+## Copyright
+© 2026 Lesley Muzavazi. All rights reserved. The SQL, scripts, write-ups and dashboard design in this repository are shared so employers can review my work. They may not be copied, republished or presented as someone else's work without my written permission. The underlying 311 request data belongs to the City of St. Louis.
