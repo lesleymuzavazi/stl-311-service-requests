@@ -1,0 +1,8 @@
+# Raw city files and built databases stay out of the repository
+*.db
+*.zip
+raw/
+data/fact_requests.csv
+2025.csv
+2026.csv
+__pycache__/

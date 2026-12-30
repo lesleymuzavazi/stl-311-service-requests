@@ -1,0 +1,56 @@
+problem_type,requests,closed_requests,median_days,p90_days,pct_closed_within_30d,still_open
+"Inspect sidewalks, ramps, and/or curbs",2157,520,171.8,496.1,7.4,1172
+Graffiti on private property,1916,1671,35.7,63.8,35.9,93
+Sewer lateral problem,1665,1044,34.6,172.8,33.0,513
+Graffiti on public property,1310,1197,26.0,49.0,58.5,36
+Inspect city tree,8678,1406,25.0,339.7,23.8,1566
+"Derelict, vandalized, inoperable, or abandoned vehicle",16943,13676,20.3,102.1,57.5,560
+Bad condition in the right of way,1918,1174,15.1,166.1,35.7,706
+"Illegal use of city right of way, someone is blocking city right of way",1539,1045,15.1,186.3,45.3,418
+Request for planting of a new city tree,2477,1926,14.8,166.0,59.4,102
+Single light(s) out on the block,4497,3987,14.1,166.8,58.9,143
+Inspect occupied property for high grass/weeds,5032,3446,13.9,142.3,49.0,978
+Snow/ice on a residential street,4463,3999,13.8,20.6,100.0,0
+"Street, alley or sidewalk cave-in or depression",4514,2799,10.8,215.6,42.2,1276
+Inspect for interior building code violations,2243,2006,10.1,97.0,68.3,197
+Vehicle (operable) illegally parked in right of way,2825,2374,9.2,86.1,67.4,240
+Request for removal of city tree stump,1026,51,9.0,145.8,29.2,75
+Pothole in a major/arterial street,4356,3738,8.0,32.3,88.4,17
+Building collapsed,1032,939,7.9,131.8,64.7,73
+Container is damaged.,9975,9361,7.8,42.8,84.1,44
+Pothole in a residential street,5941,5301,7.3,32.6,88.0,22
+Report of rollcart stolen/missing,1173,1139,6.8,14.4,95.4,2
+Inspect for exterior building damage and code violations,4972,4481,6.2,90.8,73.8,383
+Limb from a city tree has fallen,1220,581,6.1,195.1,48.6,260
+Traffic sign needs repair,3098,2841,6.1,134.6,75.5,129
+City tree or limb is down and blocking the right-of-way,2564,1199,5.9,97.5,57.9,375
+Inspect for violation of zoning code (including open storage),5193,4807,5.0,55.0,81.4,283
+Inspect private tree - possibly hazardous,1637,720,5.0,47.8,65.5,236
+Pet owner is not complying with animal laws,1724,1547,4.9,29.1,89.5,31
+Broken/Hanging Limb,2144,792,4.7,42.5,55.5,381
+I witnessed someone illegally dumping,1691,1397,4.1,60.8,77.3,115
+Request for additional containers,1489,1397,4.0,41.1,84.2,12
+Vacant building needs to be boarded up,4074,3802,3.9,28.1,86.8,228
+Street light damaged,2273,2191,3.1,180.0,65.9,41
+Check Welfare,1872,1748,3.0,29.2,88.7,56
+Container is out of position,1773,1696,2.9,19.9,93.1,7
+Dead animal in the right-of-way,1677,1565,2.9,9.8,95.9,8
+High weeds/grass around vacant building,5298,4680,2.8,63.8,81.4,55
+Container is blocking gate or driveway,1588,1316,2.0,8.2,96.4,7
+Critical Sign Needs Attention,1117,1018,1.9,8.9,97.3,5
+Debris dumped in the street or alley,6802,6201,1.9,19.0,94.6,43
+Request Refuse Foreman to contact citizen,1401,1384,1.9,8.0,96.8,11
+Request to have trash container moved,2177,2119,1.9,13.9,95.0,13
+Misc request to Refuse,1303,1278,1.7,6.2,97.9,9
+Recycling carts not collected,1065,1014,1.6,4.6,99.7,2
+Report stray dog(s) roaming at large,5200,4680,1.3,10.8,97.8,30
+Yard waste container not emptied on scheduled day,1836,1773,1.3,4.8,99.4,11
+Trash container not emptied on scheduled day,16684,15241,1.2,4.1,99.5,89
+Street repair (other than cave-in or pothole),1014,916,1.0,10.7,95.4,5
+Injured or Sick Animal,1268,1238,0.9,10.2,97.5,11
+Missed street cleaning,1410,1354,0.9,6.5,99.8,15
+Weekly bulk collection missed,5007,4555,0.8,2.9,99.6,2
+Whole block of lights out,4598,4042,0.8,2.5,99.8,2
+High weeds/grass on vacant lot,2718,2376,0.1,52.0,82.5,151
+Household has no water,1579,1421,0.1,0.3,90.8,121
+Water visibly coming up from street,2153,1874,0.1,6.7,86.0,184

@@ -1,0 +1,284 @@
+problem_code,problem_type,request_group,parent_category,top_category,type_median_days
+APPEARANCE,Concern with appearance of tap water,Water,Water,Citizen Requests,0.1898
+Alter Hist No Permit,Possible property alterations without a permit in a historic district,Prpty Insp Exterior,Cultural Resources,Prpty Insp Exterior,7.6531
+Animal Abuse,Animal Abuse,Animals,Animals and Pets,Animals,5.0034
+Animal Attack,Animal Attack,Animals,Animals and Pets,Animals,
+Animal Bite-test,Animal Bite-test,Animals,Animals and Pets,Animals,
+Animal Rescue,Animal Rescue,Animals,Animals and Pets,Animals,0.7014
+Asbestos,Asbestos pollution,Air Pollution,Air Pollution,Citizen Requests,17.7949
+Athletic Fields,Athletic field needs maintenance,Parks,Park Grounds,Parks,19.0738
+Bad Condition,Bad condition in the right of way,Right of Way Issues,Right of Way Insp,Right of Way Issues,15.1293
+Bad Condition ROW,Bad Condition ROW,Right of Way Issues,Right of Way Issues,Citizen Requests,
+"Bad Drain/Sewer, Ext",Exterior sewer problem,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,8.1052
+Bagged Leaf Pickup,Roll Cart customer request for bagged leaf pickup,Trash/Debris/Green Waste,Trash/Debris/Green Waste,Citizen Requests,6.5716
+Ballfield Benches,Park ballfield benches need repair,Parks,Park Facilities,Parks,35.4352
+Bats,Bats reported in living area,Animals,Pests and Rodents,Animals,0.5514
+Bed Bugs,Bed Bugs- residential or commercial,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,13.888
+BicycleRackApp,Request a Bicycle Rack,Vehicles,Vehicles,Citizen Requests,212.267
+Billboard Inspection,Billboard in disrepair,Prpty Insp Exterior,Building Division,Prpty Insp Exterior,21.835
+Birds-Food Cntrl,Birds in food establishment,Food Control,Food Control,Citizen Requests,12.9457
+Broken/Hanging Limb,Broken/Hanging Limb,Trees,Trees,Citizen Requests,4.7386
+Building Collapse,Building collapsed,Prpty Insp Exterior,Building Division,Prpty Insp Exterior,7.8527
+Bulky items missed,Weekly bulk collection missed,Trash/Debris/Green Waste,Collection Missed,Trash/Debris/Green Waste,0.811
+CHK-JOBSITE,Problem at recent Water Dept job site,Water,Water,Citizen Requests,0.8719
+Carriage Horses,Treatment of Carriage Horses,Animals,Animals and Pets,Animals,13.7986
+Cart dumped incomplt,My roll-cart was not completely dumped,Trash/Debris/Green Waste,Collection Unsatisfy,Trash/Debris/Green Waste,1.3972
+Cave-Ins,"Street, alley or sidewalk cave-in or depression",Right of Way Issues,Right of Way Insp,Right of Way Issues,10.7691
+Check Welfare,Check Welfare,Animals,Animals and Pets,Animals,3.0029
+Child Center,Inspect child/daycare center - interior,Community Sanitation,Community Sanitation,Citizen Requests,3.0623
+City Tree Down,City tree or limb is down and blocking the right-of-way,Trees,Trees,Citizen Requests,5.8529
+City Tree Limb Down,Limb from a city tree has fallen,Trees,Trees,Citizen Requests,6.134
+Clean Picnic Tables,Picnic tables in park need cleaning,Parks,Park Grounds,Parks,60.904
+Cntainr too heavy,Container too heavy to be emptied,Trash/Debris/Green Waste,Cntainr Overflowg,Trash/Debris/Green Waste,1.6732
+Cntnr blocking,Container is blocking gate or driveway,Trash/Debris/Green Waste,Cntainr Loctn/Qty,Trash/Debris/Green Waste,1.9754
+Cntnr knocking wires,Container is knocking overhead wires,Trash/Debris/Green Waste,Cntainr Loctn/Qty,Trash/Debris/Green Waste,1.4362
+Cntnr out of postion,Container is out of position,Trash/Debris/Green Waste,Cntainr Loctn/Qty,Trash/Debris/Green Waste,2.8867
+"Comml Dumpster, Ext",Commercial dumpster overflowing,Prpty Insp Comml,Prpty Insp Comml,Citizen Requests,7.674
+Comml coll after hrs,Commercial waste hauler collecting trash between 8:00 p.m. and 6:00 a.m.,Prpty Insp Comml,Prpty Insp Comml,Citizen Requests,4.9608
+Concrete Boulder,Concrete Boulder,Right of Way Issues,Right of Way Repair,Right of Way Issues,1.3995
+Concrete Planter,Concrete Planter,Right of Way Issues,Right of Way Repair,Right of Way Issues,0.9405
+Const Hist No Permit,Possible construction without a permit in a historic district,Prpty Insp Exterior,Cultural Resources,Prpty Insp Exterior,2.8562
+Const No Permit-Ext,Exterior construction - possibly no permit,Prpty Insp Exterior,Building Division,Prpty Insp Exterior,5.0493
+Const No Permit-Int,Interior construction - possibly no permit,Prpty Insp Interior,Building Division,Prpty Insp Interior,4.827
+Containr damaged,Container is damaged.,Trash/Debris/Green Waste,Cntainr Maintenance,Trash/Debris/Green Waste,7.8476
+Containr not level,Container is not level,Trash/Debris/Green Waste,Cntainr Maintenance,Trash/Debris/Green Waste,3.2755
+Containr smells bad,"Container smells bad, needs disinfecting",Trash/Debris/Green Waste,Cntainr Maintenance,Trash/Debris/Green Waste,3.9867
+Contract Pub Bldg Wk,Problem with public building work by city contractor,Inspect Contractor,Inspect Contractor,Citizen Requests,
+Contract Street Work,Problem with street work by city contractor,Inspect Contractor,Inspect Contractor,Citizen Requests,0.921
+Critical Sign  ,Critical Sign Needs Attention,Street Sign/Painting,Street Sign/Painting,Citizen Requests,1.9344
+Curb Repair,Curb repair,Right of Way Issues,Right of Way Insp,Right of Way Issues,
+Cut Median-Pkwy,Grass in median/parkway needs cutting,Weeds/Grass,Weeds/Grass,Citizen Requests,7.8126
+Dangerous Animal,Report a dangerous animal,Animals,Animals and Pets,Animals,2.5567
+Dead Animal,Dead animal in the right-of-way,Animals,Animals and Pets,Animals,2.9051
+Dead Limbs in Park,Dead limbs in park need to be collected,Parks,Park Grounds,Parks,45.6122
+Debris-Vacant Bldg,Debris around a vacant building,Trash/Debris/Green Waste,Dumping,Trash/Debris/Green Waste,2.8851
+Debris-Vacant Lot,Debris on a vacant lot,Trash/Debris/Green Waste,Dumping,Trash/Debris/Green Waste,4.607
+Debris-alley/street,Debris dumped in the street or alley,Trash/Debris/Green Waste,Dumping,Trash/Debris/Green Waste,1.8706
+Defective Plumbing,Interior water leak,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,10.0978
+Defective Toilet,Defective toilet,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,13.9727
+Demo Blowing Dust,Demolition blowing dust,Air Pollution,Air Pollution,Citizen Requests,9.1815
+Demolition No Permit,Demolition of building - possibly no permit,Prpty Insp Exterior,Building Division,Prpty Insp Exterior,4.4067
+Did not get cart,New resident did not get roll-cart,Trash/Debris/Green Waste,Cntainr Missing,Trash/Debris/Green Waste,5.9957
+Disabled Parking,Concern regarding disabled parking,Disability Issues,Disability Issues,Citizen Requests,1.7826
+Electrical Insp,Electrical problem in building,Prpty Insp Interior,Building Division,Prpty Insp Interior,15.0787
+FH-MAINTENANCE,Fire Hydrant in need of maintenance,Water,Water,Citizen Requests,0.9668
+FH-RUNNING,Fire Hydrant running water,Water,Water,Citizen Requests,0.1084
+Fire Exit Insp,Inspect fire exits on residential property,Prpty Insp Interior,Building Division,Prpty Insp Interior,8.7925
+Food Estab. Problem,Inspect food establishment,Food Control,Food Control,Citizen Requests,4.535
+Food worker ill,Employee working with food while ill,Food Control,Food Control,Citizen Requests,2.0269
+Foodbourne Illness,Report a foodbourne illness,Food Control,Food Control,Citizen Requests,4.7492
+Foreman cntct citizn,Request Refuse Foreman to contact citizen,Trash/Debris/Green Waste,Trash Info,Trash/Debris/Green Waste,1.9323
+Fountains,Park fountain needs maintenance,Parks,Park Facilities,Parks,5.9996
+Fumes/Smells/Odors,Unusual fumes/odors in the air,Air Pollution,Air Pollution,Citizen Requests,17.8796
+Graffiti-Park Equip,Graffiti on park equipment,Graffiti,Graffiti,Citizen Requests,9.0013
+Graffiti-Private,Graffiti on private property,Graffiti,Graffiti,Citizen Requests,35.6628
+Graffiti-Prvt Dmpstr,Graffiti on private/commercial trash dumpster,Graffiti,Graffiti,Citizen Requests,20.0139
+Graffiti-Public,Graffiti on public property,Graffiti,Graffiti,Citizen Requests,25.9743
+HOLE-DEPRESSION,HOLE-DEPRESSION,Water,Water,Citizen Requests,0.57
+HYDRANT-HIT,Fire Hydrant hit by vehicle,Water,Water,Citizen Requests,0.1046
+Hazrds Waste,Hazardous waste - exterior,Community Sanitation,Community Sanitation,Citizen Requests,10.0355
+High Grass in Park,Grass in park needs cutting,Parks,Park Grounds,Parks,7.1235
+Holiday Collct Schd,Send information on holiday collection schedules.,Trash/Debris/Green Waste,Trash Info,Trash/Debris/Green Waste,1.0262
+Homeless Call,Homeless Call,Information Calls,Information Calls,Citizen Requests,100.7581
+Housing Discrim,Report of housing discrimination,Discrimination,Discrimination,Citizen Requests,64.0424
+Idling,Vehicle regularly idling over 5 minutes,Air Pollution,Air Pollution,Citizen Requests,49.9789
+Illegal Food Estbt,Food establishment possibly operating without a permit,Food Control,Food Control,Citizen Requests,4.5811
+Illegal Use,"Illegal use of city right of way, someone is blocking city right of way",Right of Way Issues,Right of Way Insp,Right of Way Issues,15.1312
+Illegal dumpg report,I witnessed someone illegally dumping,Trash/Debris/Green Waste,Dumping,Trash/Debris/Green Waste,4.0879
+Illegl Use-Opn Storg,Inspect for violation of zoning code (including open storage),Vehicles,Vehicles,Citizen Requests,5.0106
+Impropr resdnt displ,Resident improperly disposing of refuse,Trash/Debris/Green Waste,Dumping,Trash/Debris/Green Waste,7.3852
+Inaccessible Facilty,Building does not meet ADA accessibility requirements,Disability Issues,Disability Issues,Citizen Requests,5.7733
+Inaccessible Program,Program is not ADA accessible,Disability Issues,Disability Issues,Citizen Requests,3.032
+Injured/Sick Animal,Injured or Sick Animal,Animals,Animals and Pets,Animals,0.9062
+Inmate Complaint,Inmate Complaint,Courts/Tickets/Jail,Courts/Tickets/Jail,Citizen Requests,
+Insects Food Ctrl,Insects seen at food establishment,Food Control,Food Control,Citizen Requests,3.7782
+"Insp Hotel, Int",Inspect hotel,Community Sanitation,Community Sanitation,Citizen Requests,10.7388
+Inspect City Tree,Inspect city tree,Trees,Trees,Citizen Requests,25.0006
+Inspect Private Tree,Inspect private tree - possibly hazardous,Trees,Trees,Citizen Requests,4.9953
+Instructn hshld/blky,Send instructions on proper use of trash containers to this address,Trash/Debris/Green Waste,Trash Info,Trash/Debris/Green Waste,1.1729
+Insufficient Heat,Insufficient heat,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,5.3556
+Intake Form,Intake Form,Disaster Recovery,Disaster Recovery,Citizen Requests,0.0
+LAWN-CAVEIN,LAWN-CAVEIN,Water,Water,Citizen Requests,1.2573
+LEAKING-METER,Leaking water meter,Water,Water,Citizen Requests,0.8737
+LOOSE-COVER,Loose cover on manhole,Water,Water,Citizen Requests,0.4278
+LRA Board up,Board up LRA property,LRA,LRA,Citizen Requests,6.0817
+LRA Demo Submission,LRA Demo Submission,LRA,LRA,Citizen Requests,381.7486
+LRA Tree,Inspect tree on LRA property,Trees,Trees,Citizen Requests,6.8003
+Lead Insp,Inspect for lead paint,Prpty Insp Interior,Building Division,Prpty Insp Interior,2.8791
+Leaf pick up,Leaf pick up,Right of Way Issues,Right of Way Repair,Right of Way Issues,1.6717
+Leash Law,Pet owner is not complying with animal laws,Animals,Animals and Pets,Animals,4.9428
+Leaves in Park,Request for mulching of leaves in park,Parks,Park Grounds,Parks,22.1911
+Light Damaged,Street light damaged,Street Lights,Street Lights,Citizen Requests,3.1102
+Lights ON Daytime,Lights ON during the day,Street Lights,Street Lights,Citizen Requests,1.9278
+MISSING-COVER,Missing manhole cover,Water,Water,Citizen Requests,0.9289
+Maintain Bike Trail,Bike trail in park needs maintenance,Parks,Park Grounds,Parks,19.8708
+Mechanical Insp,Mechanical problem in building,Prpty Insp Interior,Building Division,Prpty Insp Interior,61.6503
+"Mice Infstation, Int",Mice in my rental unit,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,15.041
+Misc-Animal Care,Misc request to Animal Care and Control,Animals,Animals,Citizen Requests,2.1021
+Misc-Assessor,Misc request to the Assessor,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Bd of Aldermen,Misc-Bd of Aldermen,Miscellaneous,Miscellaneous,Citizen Requests,50.8716
+Misc-Bd of Pub Svc,Misc request to Board of Public Service,Miscellaneous,Miscellaneous,Citizen Requests,6.8173
+Misc-Building Div,Misc request to Building Division,Miscellaneous,Miscellaneous,Citizen Requests,6.911
+Misc-City Emrgcy Mng,Misc request to City Emergency Management Agency (CEMA),Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Civil Rights En,Misc-Civil Rights En,Miscellaneous,Miscellaneous,Citizen Requests,5.0197
+Misc-Communications,Misc request to City Communications Div,Miscellaneous,Miscellaneous,Citizen Requests,7.1332
+Misc-Comptroller,Misc-Comptroller,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Cultural Res,Misc-Cultural Res,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Dept Human Svc,Misc request to Dept of Human Services,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Excise,Report problem with a liquor establishment,Miscellaneous,Miscellaneous,Citizen Requests,83.8651
+Misc-Facilities Mgmt,Misc request to Facilities Management,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Fire/EMS Dept,Misc request to Fire/EMS,Miscellaneous,Miscellaneous,Citizen Requests,82.9659
+Misc-Food Control,Misc request to Food Control,Miscellaneous,Miscellaneous,Citizen Requests,5.9202
+Misc-Health Dir Ofc,Misc request to Health Director's Office,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-LRA,Misc request to Land Reutilization Authority (LRA),Miscellaneous,Miscellaneous,Citizen Requests,22.0744
+Misc-License Coll,Misc-License Coll,Miscellaneous,Miscellaneous,Citizen Requests,153.0947
+Misc-Mayors Ofc,Misc-Mayors Ofc,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Nbhd Stblizn Tm,Misc request to Neighborhood Stabilization Team,Miscellaneous,Miscellaneous,Citizen Requests,0.9967
+Misc-Ofc on Disabled,Misc request to Office on the Disabled,Miscellaneous,Miscellaneous,Citizen Requests,1.1138
+Misc-Op Brightside,Misc request to Operation Brightside,Graffiti,Graffiti,Citizen Requests,38.7022
+Misc-PRF Dir Ofc,"Misc request to Parks, Rec, and Forestry Director's Office",Miscellaneous,Miscellaneous,Citizen Requests,4.0719
+Misc-Parks Div,Misc request to Parks Division,Miscellaneous,Miscellaneous,Citizen Requests,16.8365
+Misc-Public Safety,Misc request to Dept of Public Safety,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Recreation,Misc request to Recreation Division,Miscellaneous,Miscellaneous,Citizen Requests,220.0247
+Misc-Refuse Div,Misc request to Refuse,Trash/Debris/Green Waste,Trash/Debris/Green Waste,Citizen Requests,1.7092
+Misc-Registers Ofc,Misc-Registers Ofc,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Soulard Market,Misc request to Soulard Market,Miscellaneous,Miscellaneous,Citizen Requests,10.1408
+Misc-Stl Agncy Aging,Misc request to St Louis Area Agency on Aging,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Street Dept,"Miscellaneous, Street Dept.",Miscellaneous,Miscellaneous,Citizen Requests,34.9115
+Misc-Street Div,Misc request to Street Division,Miscellaneous,Miscellaneous,Citizen Requests,0.7983
+Misc-Tow Lot,Misc request to Tow Lot,Miscellaneous,Miscellaneous,Citizen Requests,
+Misc-Traffic Div,Misc request to Traffic Division,Street Sign/Painting,Street Sign/Painting,Citizen Requests,0.1357
+Misc-Water Div,Misc request to Water Division,Miscellaneous,Miscellaneous,Citizen Requests,0.4345
+Missed Cut - V Lot,Vacant lot missed on ward cutting rotation,Weeds/Grass,Weeds/Grass,Citizen Requests,0.1053
+Missed Cut - VBldg,Vacant building missed on ward cutting rotation,Weeds/Grass,Weeds/Grass,Citizen Requests,0.0938
+Mold - Food Cntrl,Mold at food establishment,Food Control,Food Control,Citizen Requests,3.9688
+Mosquito Breeding,Report of mosquito breeding site,Animals,Pests and Rodents,Animals,413.9049
+Mosquito Spraying,Request for mosquito spraying,Animals,Pests and Rodents,Animals,478.6606
+Move container,Request to have trash container moved,Trash/Debris/Green Waste,Cntainr Loctn/Qty,Trash/Debris/Green Waste,1.9399
+NOSPRAY,Request that your address not be sprayed for mosquitos,Animals,Pests and Rodents,Animals,544.8152
+NOWATER,Household has no water,Water,Water,Citizen Requests,0.0638
+New Sign Requested,Request for a new traffic sign,Street Sign/Painting,Street Sign/Painting,Citizen Requests,13.8195
+No Hep A - Food Ctrl,No Hep A - Food Ctrl,Food Control,Food Control,Citizen Requests,4.9352
+"No Hot Water, Int",No hot water in building,Prpty Insp Interior,Building Division,Prpty Insp Interior,4.9851
+No Smoke Detectors,Residential property does not have smoke detectors,Prpty Insp Interior,Building Division,Prpty Insp Interior,5.9042
+No Water - Food Ctrl,Report of no water at a food establishment,Food Control,Food Control,Citizen Requests,2.7974
+"No Water Supply, Int",No water in building,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,3.0768
+No comml dumpster,Commercial property does not have commercial dumpster,Prpty Insp Comml,Prpty Insp Comml,Citizen Requests,8.7191
+No response from DNR,Other,Air Pollution,Air Pollution,Citizen Requests,15.4803
+Noise,Industrial Noise Complaint,Community Sanitation,Community Sanitation,Citizen Requests,10.2487
+Not enough cntnrs,Request for additional containers,Trash/Debris/Green Waste,Cntainr Loctn/Qty,Trash/Debris/Green Waste,3.9883
+Not enough recyc can,Not enough recycling containers available,Recycling,Recycling Centers,Recycling,6.8003
+Open Burning,Open Burning,Fire Safety,Fire Safety,Citizen Requests,34.6786
+Other Alley Repair,Alley repair (other than cave in or pothole),Right of Way Issues,Right of Way Repair,Right of Way Issues,1.8618
+Other Signal Damaged,Pedestrian or Bike Signal Damaged or Non-functioning,Traffic Signal,Traffic Signal,Citizen Requests,2.0871
+Other Street Repair,Street repair (other than cave-in or pothole),Right of Way Issues,Right of Way Repair,Right of Way Issues,0.9715
+Over 4 Pets,Resident has more than 4 pets,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,4.3308
+Overcrowding,Overcrowding,Prpty Insp Interior,Building Division,Prpty Insp Interior,6.6921
+Ovrflwng littr barel,Litter barrel on city sidewalk is overflowing,Trash/Debris/Green Waste,Cntainr Overflowg,Trash/Debris/Green Waste,1.0987
+PRESSURE,Household has low water pressure,Water,Water,Citizen Requests,0.1396
+Park Lake,Park lake needs maintenance,Parks,Park Grounds,Parks,8.9629
+Park Restrooms,Park restrooms need maintenance or cleaning,Parks,Park Grounds,Parks,6.4342
+Park Sewer Problem,Sewer problem in the park,Parks,Park Facilities,Parks,5.6239
+Parking Lot Cndition,Parking lot in poor condition,Prpty Insp Exterior,Building Division,Prpty Insp Exterior,6.3715
+Parking Meter,Report a Damaged or Malfunctioning Parking Meter,Courts/Tickets/Jail,Courts/Tickets/Jail,Citizen Requests,18.7719
+Parking Ticket,Parking Ticket,Courts/Tickets/Jail,Courts/Tickets/Jail,Citizen Requests,19.9954
+Personal Injury,Personal Injury,Legal Claims,Legal Claims,Citizen Requests,
+Pets in restaurant,Pets in a food establishment,Food Control,Food Control,Citizen Requests,4.1026
+Playground Equipment,Playground equipment needs maintenance,Parks,Park Facilities,Parks,12.9905
+Plumbing Insp,Plumbing problem in building,Prpty Insp Interior,Building Division,Prpty Insp Interior,34.8044
+PmtApp_Tree,"Request permission to plant, remove, prune, or treat a City tree",Trees,Trees,Citizen Requests,11.0515
+Potholes - Alley,Pothole in the alley,Right of Way Issues,Right of Way Repair,Right of Way Issues,9.6254
+Potholes - Major St,Pothole in a major/arterial street,Right of Way Issues,Right of Way Repair,Right of Way Issues,8.0292
+Potholes - Residnl,Pothole in a residential street,Right of Way Issues,Right of Way Repair,Right of Way Issues,7.2942
+Ppty Maint Code-Ext,Inspect for exterior building damage and code violations,Prpty Insp Comml,Prpty Insp Comml,Citizen Requests,6.1949
+Ppty Maint Code-Int,Inspect for interior building code violations,Prpty Insp Comml,Prpty Insp Comml,Citizen Requests,10.0993
+Problem with food,Problem with the food at this establishment,Food Control,Food Control,Citizen Requests,5.6906
+Prohibited Animal,Prohibited animals on premise,Animals,Animals and Pets,Animals,5.7605
+Property Damage-DOH,Property Damage-DOH,Legal Claims,Legal Claims,Citizen Requests,5.7632
+Property Damage-FOR,Property Damage-FOR,Legal Claims,Legal Claims,Citizen Requests,17.135
+Property Damage-LRA,Property damage caused by or to LRA property.,Legal Claims,Legal Claims,Citizen Requests,23.2524
+Property Damage-PRK,Property Damage-PRK,Legal Claims,Legal Claims,Citizen Requests,141.1079
+Property Damage-REF,Claims Investigation,Legal Claims,Legal Claims,Citizen Requests,6.8315
+Property Damage-SDP,Property Damage-SDP,Legal Claims,Legal Claims,Citizen Requests,7.1054
+Property Damage-SDV,Property Damage-SDV,Legal Claims,Legal Claims,Citizen Requests,20.8042
+Property Damage-TLD,Property Damage-TLD,Legal Claims,Legal Claims,Citizen Requests,54.9874
+Property Damage-TOW,Property Damage-TOW,Legal Claims,Legal Claims,Citizen Requests,42.1128
+Protests Pol Bhvr,Protests Pol Bhvr,Dept of Public Safety,Dept of Public Safety,Citizen Requests,
+Pub Accmdtn Discrim,Report of discriminating public accomodations,Discrimination,Discrimination,Citizen Requests,27.1421
+Public Nuisance Rpt,Public Nuisance,Nuisance Complaint,Nuisance Complaint,Citizen Requests,
+Public Swim Pool,Inspect public swimming pool,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,11.8992
+"Rat Infestation, Int",Rats inside building,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,12.9172
+Rats (Exterior),Rats seen - exterior of property,Animals,Pests and Rodents,Animals,4.8489
+Rats/Mice Food Ctrl,Rats/mice seen at a food establishment,Food Control,Food Control,Citizen Requests,5.5949
+"Raw Garbage, Ext",Raw garbage on property,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,8.5174
+Rcy Pickup Missed,Containers need to be emptied at recycling center,Recycling,Recycling Centers,Recycling,6.9866
+Rec Bldg Maintenance,City recreation center maintenance needed,Recreation Center,Recreation Center,Citizen Requests,5.682
+Rec Equipment,Recreation equipment request,Recreation Center,Recreation Center,Citizen Requests,3.4808
+Rec Housekeeping,Recreation center request for housekeeping,Recreation Center,Recreation Center,Citizen Requests,
+Rec Programming,Recreation center request for new programming,Recreation Center,Recreation Center,Citizen Requests,
+Rec-Athletic Lights,Ballfield lights need maintenance,Parks,Park Facilities,Parks,1.5195
+Recycling not collec,Recycling carts not collected,Recycling,Roll Carts,Recycling,1.6358
+Refuse Info Call,Refuse Info Call,Trash/Debris/Green Waste,Trash Info,Trash/Debris/Green Waste,0.0
+Refuse not collected,Trash container not emptied on scheduled day,Trash/Debris/Green Waste,Collection Missed,Trash/Debris/Green Waste,1.1997
+Remove cntnr,Request container be removed,Trash/Debris/Green Waste,Cntainr Loctn/Qty,Trash/Debris/Green Waste,3.9274
+RequestReassessment,Request Tornado Damage Reassessment of Building Condition,Disaster Recovery,Disaster Recovery,Citizen Requests,87.9295
+Residnl Prvt Dmpstr,Private hauler residential dumpster overflowing,Trash/Debris/Green Waste,Comml/Private Dmpstr,Trash/Debris/Green Waste,1.8775
+"Roach Infestn, Int",Roaches inside building,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,15.2339
+Rollcart stolen/misg,Report of rollcart stolen/missing,Trash/Debris/Green Waste,Cntainr Missing,Trash/Debris/Green Waste,6.7912
+STREET-CAVEIN,STREET-CAVEIN,Water,Water,Citizen Requests,0.0982
+Sewer Lateral Defect,Sewer lateral problem,Right of Way Issues,Right of Way Insp,Right of Way Issues,34.6067
+Sidewalk Repair,"Inspect sidewalks, ramps, and/or curbs",Disability Issues,Disability Issues,Citizen Requests,171.7767
+Sign needs attention,Traffic sign needs repair,Street Sign/Painting,Street Sign/Painting,Citizen Requests,6.0501
+Signal Bulb Out,Traffic signal bulb out,Traffic Signal,Traffic Signal,Citizen Requests,0.6509
+Signal Damaged,Traffic signal damaged or facing wrong way,Traffic Signal,Traffic Signal,Citizen Requests,0.5683
+Signal Dark,Traffic signal is completely out,Traffic Signal,Traffic Signal,Citizen Requests,0.3379
+Signal Stuck,"Traffic signal is stuck, not changing",Traffic Signal,Traffic Signal,Citizen Requests,0.2885
+Signals Flashing,Traffic signals on flash,Traffic Signal,Traffic Signal,Citizen Requests,0.3694
+Signals out of sync,Traffic signals are not in sync with traffic flow,Traffic Signal,Traffic Signal,Citizen Requests,2.0421
+Single Light Out,Single light(s) out on the block,Street Lights,Street Lights,Citizen Requests,14.1193
+Sirens Not Heard,Weather sirens not heard during testing,Disaster Prep,Disaster Prep,Citizen Requests,0.7697
+Smkng Ban Issue,Report a smoking ban violation,Prpty Insp Comml,Prpty Insp Comml,Citizen Requests,12.4294
+Smoke/CO Alarm Req,Smoke alarm installation request,Fire Safety,Fire Safety,Citizen Requests,
+Snow blkg dsabl acs,Snow blkg dsabl acs,Disability Issues,Disability Issues,Citizen Requests,0.0
+Snow/Ice - Major St,Plow/salt a major thouroughfare,Right of Way Issues,Right of Way Repair,Right of Way Issues,5.8012
+Snow/Ice - Residnl,Snow/ice on a residential street,Right of Way Issues,Right of Way Repair,Right of Way Issues,13.7974
+Sprinkler Systems,Inadequate sprinkler systems in a commercial building,Fire Safety,Fire Safety,Citizen Requests,10.9854
+Stagnant Water,Unsanitary conditions -exterior,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,245.1796
+Stray Animal Cntnd,I have a stray dog contained for pick up,Animals,Animals and Pets,Animals,1.1136
+Stray Cat,Report stray cat(s),Animals,Animals and Pets,Animals,6.9182
+Stray Dog At Large,Report stray dog(s) roaming at large,Animals,Animals and Pets,Animals,1.3056
+Street Cleaning,Missed street cleaning,Right of Way Issues,Right of Way Repair,Right of Way Issues,0.9271
+Street Painting Requ,Request for street painting/striping,Street Sign/Painting,Street Sign/Painting,Citizen Requests,49.0422
+Stump Removal,Request for removal of city tree stump,Trees,Trees,Citizen Requests,9.0195
+Surrender Pet,Information/assistance re-homing my own pet.,Animals,Animals and Pets,Animals,3.1321
+TASTE/ODOR,Water has poor taste/odor,Water,Water,Citizen Requests,0.9443
+TDebris-alley/street,Tornado Debris Removal,Disaster Recovery,Disaster Recovery,Citizen Requests,20.3028
+Tent Encampment,Tent Encampment,Information Calls,Information Calls,Citizen Requests,75.0472
+"Tire Storage, Ext",Improper tire storage,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,7.6673
+Too many cntnrs,Report of too many alley containers,Trash/Debris/Green Waste,Cntainr Loctn/Qty,Trash/Debris/Green Waste,3.7117
+Traffic Graffiti,Graffiti on a traffic sign/device,Graffiti,Graffiti,Citizen Requests,5.9946
+Traffic Ticket,Traffic Ticket,Courts/Tickets/Jail,Courts/Tickets/Jail,Citizen Requests,
+Trash in the Park,Trash needs to be collected in park,Trash/Debris/Green Waste,Dumping,Trash/Debris/Green Waste,8.7998
+Trash/Grbage Fd Ctrl,Improper trash disposal at a food establishment,Food Control,Food Control,Citizen Requests,5.2346
+Tree Planting requst,Request for planting of a new city tree,Trees,Trees,Citizen Requests,14.7932
+Truck dropped litter,Refuse truck dropped trash,Trash/Debris/Green Waste,Collection Unsatisfy,Trash/Debris/Green Waste,1.1054
+Unauthrz use contain,Commercial use of city container,Trash/Debris/Green Waste,Dumping,Trash/Debris/Green Waste,4.2321
+"Unsanitary Pets, Ext",Unsanitary keeping of pets/feces in yard not picked up,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,5.5358
+Unsatisfy Cut - VLot,Vacant lot cut incomplete,Weeds/Grass,Weeds/Grass,Citizen Requests,0.0991
+Unsatisfy Cut -VBldg,Vacant building cut incomplete,Weeds/Grass,Weeds/Grass,Citizen Requests,0.0656
+Vacnt Bldg Unsecured,Vacant building needs to be boarded up,Prpty Insp Exterior,Building Division,Prpty Insp Exterior,3.8683
+Vehicle Towing,"Derelict, vandalized, inoperable, or abandoned vehicle",Vehicles,Vehicles,Citizen Requests,20.3132
+Vehicle-Rt of Way,Vehicle (operable) illegally parked in right of way,Vehicles,Vehicles,Citizen Requests,9.2233
+WALK-CAVEIN,WALK-CAVEIN,Water,Water,Citizen Requests,0.2352
+WATER-CITZN-PROP-DAM,WATER-CITZN-PROP-DAM,Legal Claims,Legal Claims,Citizen Requests,0.0708
+WTR-COMING-UP,Water visibly coming up from street,Water,Water,Citizen Requests,0.1309
+WTR-VACANT-BLDG,Water running from a vacant building,Water,Water,Citizen Requests,0.4357
+"Wastewater, Basement",Wastewater in the basement,Prpty Insp Interior,Commty Sanitation,Prpty Insp Interior,10.2559
+"Wastewater, Ext",Wastewater in yard,Prpty Insp Exterior,Commty Sanitation,Prpty Insp Exterior,7.1558
+Weeds-Alley,Weeds-Alley,Weeds/Grass,Weeds/Grass,Citizen Requests,
+Weeds-Occupied Ppty,Inspect occupied property for high grass/weeds,Weeds/Grass,Weeds/Grass,Citizen Requests,13.9227
+Weeds-Vacant Bldg,High weeds/grass around vacant building,Weeds/Grass,Weeds/Grass,Citizen Requests,2.7842
+Weeds-Vacant Lot,High weeds/grass on vacant lot,Weeds/Grass,Weeds/Grass,Citizen Requests,0.0562
+Whole Blk Lights Out,Whole block of lights out,Street Lights,Street Lights,Citizen Requests,0.7698
+Wildlife Issue,Wildlife Issue,Animals,Pests and Rodents,Animals,0.734
+Yrd Wste Not Collect,Yard waste container not emptied on scheduled day,Trash/Debris/Green Waste,Collection Missed,Trash/Debris/Green Waste,1.2558

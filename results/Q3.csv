@@ -1,0 +1,75 @@
+neighborhood_name,neighborhood_id,closed_requests,pct_slower_than_type_median,avg_days_vs_type_median
+DeBaliviere Place,47,1027,61.7,32.7
+Visitation Park,49,633,60.7,31.9
+Academy,51,2409,60.4,25.9
+Skinker DeBaliviere,46,1707,58.6,24.3
+Shaw,27,3020,57.8,15.5
+Columbus Square,62,569,57.6,18.4
+Lafayette Square,32,1119,57.5,22.4
+West End,48,3521,57.4,20.7
+College Hill,66,1748,56.9,22.3
+Wells Goodfellow,50,2804,56.7,15.0
+Lewis Place,54,1277,56.6,22.6
+Vandeventer,58,1495,56.5,18.7
+Central West End,38,5493,56.4,19.4
+The Greater Ville,56,3466,56.3,30.7
+Tiffany,29,529,56.3,33.3
+Hamilton Heights,78,2037,56.2,22.2
+Penrose,69,4349,56.1,17.6
+LaSalle Park,34,563,55.8,19.5
+The Gate District,31,1579,55.5,16.3
+Fountain Park,53,1088,55.3,19.7
+Benton Park,22,2867,54.7,19.6
+Gravois Park,19,3992,54.7,17.0
+The Ville,57,953,54.5,28.1
+Carr Square,61,517,54.4,13.1
+Near North Riverfront,64,1014,54.3,14.5
+Forest Park Southeast,39,2260,54.2,14.5
+Covenant Blu-Grand Center,77,1147,54.0,14.9
+Fairground Neighborhood,67,866,53.8,16.2
+Clayton Tamm,42,1729,53.7,9.0
+Hi-Pointe,44,1401,53.4,7.5
+Compton Heights,26,985,53.1,17.3
+Mark Twain I-70 Industrial,70,1132,53.1,22.7
+Tower Grove East,25,3936,53.0,16.1
+Walnut Park East,72,3203,52.8,14.0
+Mark Twain,71,2407,52.6,14.1
+Old North St. Louis,63,1017,52.6,15.1
+Downtown West,36,2266,52.3,14.1
+Downtown,35,2241,51.9,14.7
+Benton Park West,30,2897,51.8,16.5
+Fox Park,24,1577,51.6,16.8
+Soulard,21,1927,51.6,19.2
+Baden,74,5037,51.5,13.2
+Botanical Heights,28,1007,51.4,13.9
+Midtown,37,1389,51.3,13.9
+JeffVanderLou,59,2773,51.0,10.6
+O'Fallon,68,3569,50.9,15.1
+McKinley Heights,23,1220,50.8,17.2
+Tower Grove South,15,6952,50.7,13.9
+Cheltenham,41,596,50.2,12.0
+Hyde Park,65,2012,50.2,11.0
+Marine Villa,18,1767,50.2,12.5
+Franz Park,43,1933,50.1,5.2
+St. Louis Place,60,1284,50.1,11.6
+North Hampton,14,3961,49.0,13.3
+Southwest Garden,13,2775,48.7,8.5
+Walnut Park West,76,3087,48.6,14.6
+Lindenwood Park,9,5484,48.5,8.2
+North Pointe,73,2685,48.4,12.1
+Kingsway East,55,2393,48.2,13.9
+Kingsway West,52,1550,47.5,16.1
+Southampton,7,3213,46.9,9.4
+Clifton Heights,11,1796,46.4,7.0
+The Hill,12,1683,45.5,10.3
+Dutchtown,16,8575,44.7,11.1
+St. Louis Hills,8,5174,44.6,7.1
+Ellendale,10,1168,44.4,5.8
+Riverview,75,508,44.3,10.3
+Princeton Heights,6,3812,43.9,8.3
+Mount Pleasant,17,2393,42.2,6.7
+Holly Hills,3,1572,41.5,9.1
+Bevo Mill,5,7772,40.4,7.3
+Boulevard Heights,4,6093,39.8,5.4
+Carondelet,1,6208,39.4,6.4
+Patch,2,2732,36.9,4.9
